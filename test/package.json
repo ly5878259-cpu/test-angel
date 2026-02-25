@@ -1,0 +1,13 @@
+{
+  "name": "test-angel",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "playwright-core": "^1.43.0",
+    "@sparticuz/chromium": "^119.0.0"
+  }
+}
